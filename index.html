@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Andrea Martin — Portfolio de desarrolladora web. Proyectos modernos, creativos y profesionales.">
+    <meta name="keywords" content="portfolio, web developer, frontend, Andrea Martin, diseño web">
+    <meta name="author" content="Andrea Martin">
+    <title>Andrea Martin | Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Particle Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <a href="#home" class="logo">Andrea<span>.</span></a>
+        
+        <div class="bx bx-menu" id="menu-icon"></div>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="active" data-i18n="nav_home">Inicio</a>
+            <a href="#about" data-i18n="nav_about">Sobre mí</a>
+            <a href="#skills" data-i18n="nav_skills">Habilidades</a>
+            <a href="#personal-projects" data-i18n="nav_personal">Proyectos Personales</a>
+            <a href="#professional-projects" data-i18n="nav_professional">Desarrollo Profesional</a>
+            <a href="#experience" data-i18n="nav_experience">Experiencia</a>
+            <a href="#contact" data-i18n="nav_contact">Contacto</a>
+        </nav>
+
+        <div class="lang-selector">
+            <button class="lang-btn active" onclick="changeLang('es')">ES</button>
+            <button class="lang-btn" onclick="changeLang('en')">EN</button>
+            <button class="lang-btn" onclick="changeLang('it')">IT</button>
+        </div>
+    </header>
+
+    <!-- ===================== HOME ===================== -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3 data-i18n="home_hello">¡Hola, soy</h3>
+            <h1 data-i18n="home_name">Andrea Martin</h1>
+            <h3 data-i18n="home_role">Desarrolladora Web <span class="multiple-text"></span></h3>
+            <p data-i18n="home_desc">Me apasiona crear experiencias visuales modernas, limpias e intuitivas. Transforma tu visión en una realidad digital conmigo.</p>
+            
+            <div class="btn-box">
+                <a href="#personal-projects" class="btn" data-i18n="btn_projects">Ver Proyectos</a>
+                <a href="#contact" class="btn btn-secondary" data-i18n="btn_contact">Contactar</a>
+            </div>
+            
+            <div class="social-media">
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+            </div>
+        </div>
+        
+        <div class="home-img">
+            <div class="profile-frame">
+                <img src="assets/img/profile.png" alt="Andrea Martin - Desarrolladora Web">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="about" id="about">
+        <h2 class="heading" data-i18n="about_title">Sobre <span>mí</span></h2>
+        
+        <div class="about-container">
+            <div class="about-img">
+                <img src="assets/img/about.png" alt="Andrea Martin trabajando">
+            </div>
+            <div class="about-content">
+                <h3 data-i18n="about_subtitle">Más que código, diseño y pasión.</h3>
+                <p data-i18n="about_text_1">Soy una profesional enfocada en el detalle. Disfruto construyendo interfaces elegantes y resolviendo problemas complejos de manera eficiente. Mi objetivo siempre es unir la estética visual con la solidez funcional.</p>
+                <div class="about-info">
+                    <div class="info-item">
+                        <i class='bx bx-book-open'></i>
+                        <div>
+                            <h4 data-i18n="about_studies">Estudios</h4>
+                            <p data-i18n="about_studies_desc">Ingeniería / Desarrollo de Software</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class='bx bx-briefcase-alt-2'></i>
+                        <div>
+                            <h4 data-i18n="about_exp">Experiencia</h4>
+                            <p data-i18n="about_exp_desc">+3 Años en Desarrollo Web</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="btn" data-i18n="btn_cv">Descargar CV <i class='bx bx-download'></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="skills" id="skills">
+        <h2 class="heading" data-i18n="skills_title">Mis <span>Habilidades</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class='bx bxl-html5' style="color: #E34F26;"></i>
+                <h3>HTML5</h3>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-css3' style="color: #1572B6;"></i>
+                <h3>CSS3 / SASS</h3>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-javascript' style="color: #F7DF1E;"></i>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-react' style="color: #61DAFB;"></i>
+                <h3>React / Vue</h3>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-nodejs' style="color: #339933;"></i>
+                <h3>Node.js</h3>
+            </div>
+            <div class="skill-card">
+                <i class='bx bxl-git' style="color: #F05032;"></i>
+                <h3>Git / GitHub</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PERSONAL PROJECTS ===================== -->
+    <section class="projects" id="personal-projects">
+        <h2 class="heading" data-i18n="personal_title">Proyectos <span>Personales</span></h2>
+        <div class="project-container">
+            <!-- Card 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="assets/img/project-tasks.png" alt="App de Gestión de Tareas">
+                    <div class="project-links">
+                        <a href="#" aria-label="Live Demo"><i class='bx bx-link-external'></i></a>
+                        <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>App de Gestión de Tareas</h3>
+                    <p>Una aplicación limpia e intuitiva para gestionar el día a día. Construida con un enfoque en la experiencia de usuario y diseño minimalista.</p>
+                    <div class="tech-tags">
+                        <span>React</span>
+                        <span>CSS Modules</span>
+                        <span>Firebase</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="assets/img/project-ecommerce.png" alt="Clon de E-commerce">
+                    <div class="project-links">
+                        <a href="#" aria-label="Live Demo"><i class='bx bx-link-external'></i></a>
+                        <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Clon de E-commerce</h3>
+                    <p>Diseño conceptual de una tienda online moderna con carrito interactivo, animaciones suaves y un flujo de compra fluido.</p>
+                    <div class="tech-tags">
+                        <span>JavaScript</span>
+                        <span>HTML/CSS</span>
+                        <span>Stripe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROFESSIONAL PROJECTS ===================== -->
+    <section class="projects pro-projects" id="professional-projects">
+        <h2 class="heading" data-i18n="pro_title">Trabajo <span>Profesional</span></h2>
+        <div class="pro-container">
+            <!-- Pro Card 1 -->
+            <div class="pro-card">
+                <div class="pro-header">
+                    <h3>Plataforma de Analíticas Corporativas</h3>
+                    <span class="pro-company"><i class='bx bx-building-house'></i> TechCorp Solutions</span>
+                </div>
+                <div class="pro-body">
+                    <p class="pro-role"><strong>Rol:</strong> Frontend Developer</p>
+                    <p class="pro-desc">Desarrollo de un panel de control interactivo para visualizar miles de puntos de datos en tiempo real.</p>
+                    <div class="pro-results">
+                        <h4>Resultados clave:</h4>
+                        <ul>
+                            <li><i class='bx bx-check-circle'></i>Reducción del tiempo de carga en un 40%.</li>
+                            <li><i class='bx bx-check-circle'></i>Implementación exitosa de visualizaciones responsive.</li>
+                            <li><i class='bx bx-check-circle'></i>Migración asíncrona de datos pesados.</li>
+                        </ul>
+                    </div>
+                    <div class="tech-tags mt">
+                        <span>Vue.js</span>
+                        <span>Chart.js</span>
+                        <span>Tailwind</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pro Card 2 -->
+            <div class="pro-card">
+                <div class="pro-header">
+                    <h3>Sistema de Retención de Clientes CRM</h3>
+                    <span class="pro-company"><i class='bx bx-building-house'></i> InnoTech Business</span>
+                </div>
+                <div class="pro-body">
+                    <p class="pro-role"><strong>Rol:</strong> Fullstack Developer</p>
+                    <p class="pro-desc">Reingeniería del flujo de atención al cliente incorporando IA simplificada.</p>
+                    <div class="pro-results">
+                        <h4>Resultados clave:</h4>
+                        <ul>
+                            <li><i class='bx bx-check-circle'></i>Aumento de la retención de usuarios un 15%.</li>
+                            <li><i class='bx bx-check-circle'></i>Sistema integrado de tickets y notificaciones.</li>
+                        </ul>
+                    </div>
+                    <div class="tech-tags mt">
+                        <span>Node.js</span>
+                        <span>React</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE / TIMELINE ===================== -->
+    <section class="timeline-section" id="experience">
+        <h2 class="heading" data-i18n="timeline_title">Trayectoria y <span>Experiencia</span></h2>
+        
+        <div class="timeline">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2021 - Presente</div>
+                <div class="timeline-content">
+                    <h3>Desarrolladora Web Pleno</h3>
+                    <h4>Agencia Creativa XYZ</h4>
+                    <p>Desarrollo y mantenimiento de webs escalables, mentoring de perfiles junior y arquitectura frontend.</p>
+                </div>
+            </div>
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2019 - 2021</div>
+                <div class="timeline-content">
+                    <h3>Desarrolladora Junior</h3>
+                    <h4>Startup ABC</h4>
+                    <p>Creación de interfaces web responsive, optimización SEO y conexión de APIs REST.</p>
+                </div>
+            </div>
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2014 - 2018</div>
+                <div class="timeline-content">
+                    <h3>Grado en Ingeniería de Software</h3>
+                    <h4>Universidad de Tecnología</h4>
+                    <p>Mención de honor en diseño de interfaces de usuario.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact">
+        <h2 class="heading" data-i18n="contact_title">Ponte en <span>Contacto</span></h2>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-box">
+                    <i class='bx bx-envelope'></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>andrea.martin@example.com</p>
+                    </div>
+                </div>
+                <div class="contact-box">
+                    <i class='bx bxl-linkedin'></i>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/andreamartin</p>
+                    </div>
+                </div>
+                <div class="contact-box">
+                    <i class='bx bx-map'></i>
+                    <div>
+                        <h3>Ubicación</h3>
+                        <p>Madrid, España</p>
+                    </div>
+                </div>
+            </div>
+
+            <form action="#" class="contact-form" id="contact-form">
+                <div class="input-box">
+                    <input type="text" placeholder="Nombre completo" required>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="input-box">
+                    <input type="tel" placeholder="Teléfono (Opcional)">
+                    <input type="text" placeholder="Asunto" required>
+                </div>
+                <textarea cols="30" rows="10" placeholder="Tu mensaje..." required></textarea>
+                <button type="submit" class="btn" data-i18n="contact_btn">Enviar Mensaje <i class='bx bx-send'></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>&copy; 2026 Andrea Martin. Todos los derechos reservados.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home" aria-label="Volver arriba"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="lang.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
